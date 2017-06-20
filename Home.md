@@ -4,7 +4,12 @@ This is the documentation for the RESTful Chat API. The details provided contain
 The endpoints are stated with HTTP method for the request along with the URI.  
 Example,  
 `GET /api/users/user1`  
+To get the full endpoint in browser, URL will be:  
+`https://www.localhost:8080/api/users/user1`  
+  
+The examples in the rest of the documentation will be based on [cURL](https://curl.haxx.se/docs/manpage.html) commands. These can be run on command line such as in Terminal of a Linux system to make the respective request. In windows, the commands need to be slightly modified.  
+  
+<{}> is used as placeholder for which the user is required to supply a value.  
 
-    
 
 
