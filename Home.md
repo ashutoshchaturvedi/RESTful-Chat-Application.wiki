@@ -10,6 +10,13 @@ To get the full endpoint in browser, URL will be:
 The examples in the rest of the documentation will be based on [cURL](https://curl.haxx.se/docs/manpage.html) commands. These can be run on command line such as in Terminal of a Linux system to make the respective request. In windows, the commands need to be slightly modified.  
   
 `{}` is used as placeholder for which the user is required to supply a value.  
+## Security and Authentication  
+The Chat API is SSL based and require a user to register with the application before making any subsequent API call. The user must authorize against the API using basic authorization with his/her username and password credentials.  
+### Basic Authorization  
+Below is the format for the basic authorization  
 
+> `{email_id}:{password}`  
+Example,  
+> `curl -u user1@mymail.com:password123 https:/localhost:8080/api/users/user1`
 
 
