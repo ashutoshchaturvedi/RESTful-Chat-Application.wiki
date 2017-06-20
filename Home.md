@@ -2,8 +2,8 @@
 ## Introduction  
 This is the documentation for the RESTful Chat API. The details provided contain information about endpoints, usage and restrictions.  
 The endpoints are stated with HTTP method for the request along with the URI.  
-Example,  
-`GET /api/users/user1`  
+> Example,  
+> `GET /api/users/user1`  
 To get the full endpoint in browser, URL will be:  
 `https://www.localhost:8080/api/users/user1`  
   
@@ -15,8 +15,8 @@ The Chat API is SSL based and require a user to register with the application be
 ### Basic Authorization  
 Below is the format for the basic authorization  
 
-> `{email_id}:{password}`  
-Example,  
+`{email_id}:{password}`  
+> Example,  
 > `curl -u user1@mymail.com:password123 https:/localhost:8080/api/users/user1`
 
 
