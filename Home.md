@@ -19,5 +19,12 @@ Below is the format for the basic authorization
 `{email_id}:{password}`  
 > Example,  
 > `curl -u user1@mymail.com:password123 https:/localhost:8080/api/users/user1`
-
+  
+## Request Format  
+The request need to be in *JSON* format. The PUT and POST requests need to have `Content-Type: application/json` set in the header field of the request.`Accept: application/json` need to be set in all the requests header field.  
+  
+## Response Format  
+The application responds with HTTP status code 200 for successful requests. The result set of response will be in *JSON* form in the response body.  
+> Example,
+> `here`
 
