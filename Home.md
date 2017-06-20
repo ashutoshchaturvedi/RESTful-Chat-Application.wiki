@@ -9,7 +9,7 @@ To get the full endpoint in browser, URL will be:
   
 The examples in the rest of the documentation will be based on [cURL](https://curl.haxx.se/docs/manpage.html) commands. These can be run on command line such as in Terminal of a Linux system to make the respective request. In windows, the commands need to be slightly modified.  
   
-<{}> is used as placeholder for which the user is required to supply a value.  
+`{}` is used as placeholder for which the user is required to supply a value.  
 
 
 
