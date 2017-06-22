@@ -14,5 +14,5 @@ Users are JSON objects with below format:
 
 ### Get User  
 ```diff
-- GET /api/users/1
+GET /api/users/1
 ```
