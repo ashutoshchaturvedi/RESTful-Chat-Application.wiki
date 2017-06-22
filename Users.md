@@ -12,21 +12,40 @@ Users are JSON objects with below format:
 | lastName  | string  | no        | Last Name of the user           |
 | role      | string  | yes       | Internal Role of the user       |
 
+### Register User  
+```diff
+- POST /api/users/register
+```
+This will register the new user in the application.  
+#### Allowed for  
+* Everyone  
+#### Using cURL  
+```
+curl -X POST \
+  http://localhost:8080/api/users/register \
+  -d '{
+	"email" : "john@smith.edu",
+	"password" : "123456",
+	"firstName": "john",
+	"lastName" : "smith"
+}'
+```
+#### Response Example  
+```
+User registered! The new user id is: 1
+```
+  
 ### Get User  
 ```diff
 - GET /api/users/{user_id}
 ```
-This will return all the information about the user id *user_id*  
+This will return all the information about the *user_id*  
 #### Allowed for  
 * Everyone  
 #### Using cURL  
 ```
 curl -X GET \
-  http://localhost:8080/api/users/1 \
-  -d '{
-	"firstName": "sameer",
-	"lastName" : "sharma"
-}'
+  http://localhost:8080/api/users/1
 ```
 #### Response Example  
 ```
