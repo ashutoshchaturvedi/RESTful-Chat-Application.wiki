@@ -14,9 +14,9 @@ Users are JSON objects with below format:
 
 ### Get User  
 ```diff
-- GET /api/users/1
+- GET /api/users/{user_id}
 ```
-This will return all the information about the user id *1*  
+This will return all the information about the user id *user_id*  
 #### Allowed for  
 * Everyone  
 #### Using cURL  
