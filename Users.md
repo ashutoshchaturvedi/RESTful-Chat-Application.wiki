@@ -11,3 +11,8 @@ Users are JSON objects with below format:
 | firstName | string  | no        | First Name of the user          |
 | lastName  | string  | no        | Last Name of the user           |
 | role      | string  | yes       | Internal Role of the user       |
+
+### Get User  
+```diff
+- GET /api/users/1
+```
