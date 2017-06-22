@@ -51,3 +51,33 @@ curl -X GET \
 ```
 User [id=1, email=John@smith.com, firstName=John, lastName=smith]
 ```
+  
+### Get Users  
+```diff
+- GET /api/users/getUsers
+```
+This will return information about all the users present.  
+#### Allowed for  
+* Everyone  
+#### Using cURL  
+```
+curl -X GET \
+  http://localhost:8080/api/users/getUsers \
+```
+#### Response Example  
+```
+[
+    {
+        "id": 1,
+        "email": "john@smith.edu",
+        "firstName": "john",
+        "lastName": "smith"
+    },
+    {
+        "id": 2,
+        "email": "smith@ncsu.edu",
+        "firstName": "smith",
+        "lastName": "john"
+    }
+]
+```
