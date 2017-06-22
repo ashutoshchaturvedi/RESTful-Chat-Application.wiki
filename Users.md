@@ -16,3 +16,19 @@ Users are JSON objects with below format:
 ```diff
 - GET /api/users/1
 ```
+This will return all the information about the user id *1*  
+#### Allowed for  
+* Everyone  
+#### Using cURL  
+```
+curl -X GET \
+  http://localhost:8080/api/users/1 \
+  -d '{
+	"firstName": "sameer",
+	"lastName" : "sharma"
+}'
+```
+#### Response Example  
+```
+User [id=1, email=John@smith.com, firstName=John, lastName=smith]
+```
