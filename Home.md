@@ -35,4 +35,5 @@ The application responds with HTTP status code 200 for successful requests. The 
         "lastName": "smith"
     }
 ]
+```
 
