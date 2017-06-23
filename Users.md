@@ -25,6 +25,7 @@ This will register the new user in the application.
 ```
 curl -X POST \
   http://localhost:8080/api/users/register \
+  -H 'content-type: application/json' \
   -d '{
 	"email" : "john@smith.edu",
 	"password" : "123456",
