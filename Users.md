@@ -101,7 +101,7 @@ This will allow owner to edit its own user profile.
 #### Using cURL  
 ```
 curl -X PUT \
--u john@smith.com:123456 \
+-u john@smith.edu:123456 \
 -H "Content-Type: application/json" \
 -d '{ "firstName": "johnson", "lastName" : "smith"}' \
 http://localhost:8080/api/users/editProfile/1
