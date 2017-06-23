@@ -1,7 +1,8 @@
 # Chat Message  
 This API can be used to retrieve the messages by a user or send a message to another user.  
 ### JSON Format  
-Chat messages are JSON objects with below format:  
+Chat messages are JSON objects with below format:   
+ 
 | Name            | Type     | Read-Only | Description                          |
 |-----------------|----------|-----------|--------------------------------------|
 | id              | integer  | yes       | The unique message id of the message |
@@ -9,6 +10,7 @@ Chat messages are JSON objects with below format:
 | recipientUserId | integer  | yes       | The user id of the receiver          |
 | message         | string   | no        | Text of the chat message             |
 | timestamp       | datetime | no        | Time of the message                  |  
+
 
 ***
 ### Get Message  
