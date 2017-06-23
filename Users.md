@@ -69,7 +69,7 @@ This will return information about all the users present.
 #### Using cURL  
 ```
 curl -X GET \
-  http://localhost:8080/api/users/getUsers \
+  http://localhost:8080/api/users/getUsers
 ```
 #### Response Example  
 ```
