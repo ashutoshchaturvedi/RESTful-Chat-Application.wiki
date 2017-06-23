@@ -23,7 +23,7 @@ Returns all the messages received by the authorized request user.
 #### Using cURL  
 ```
 curl -X GET \
--u john@smith.com:123456 \
+-u john@smith.edu:123456 \
 -H "Content-Type: application/json" \
 http://localhost:8080/api/chat/getMessage  
 ```
