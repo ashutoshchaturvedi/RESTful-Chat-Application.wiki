@@ -26,5 +26,13 @@ The request need to be in *JSON* format. The PUT and POST requests need to have 
 ## Response Format  
 The application responds with HTTP status code 200 for successful requests. The result set of response will be in *JSON* form in the response body.  
 > Example,
-> `here`
+> ```
+[
+    {
+        "id": 1,
+        "email": "john@smith.edu",
+        "firstName": "john",
+        "lastName": "smith"
+    }
+]
 
