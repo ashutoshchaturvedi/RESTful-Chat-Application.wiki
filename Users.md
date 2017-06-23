@@ -12,6 +12,8 @@ Users are JSON objects with below format:
 | lastName  | string  | no        | Last Name of the user           |
 | role      | string  | yes       | Internal Role of the user       |
 
+***
+
 ### Register User  
 ```diff
 - POST /api/users/register
@@ -33,8 +35,10 @@ curl -X POST \
 #### Response Example  
 ```
 User registered! The new user id is: 1
-```
-  
+```  
+***
+
+
 ### Get User  
 ```diff
 - GET /api/users/{user_id}
@@ -50,8 +54,10 @@ curl -X GET \
 #### Response Example  
 ```
 User [id=1, email=John@smith.com, firstName=John, lastName=smith]
-```
-  
+```  
+***
+
+
 ### Get Users  
 ```diff
 - GET /api/users/getUsers
@@ -81,6 +87,8 @@ curl -X GET \
     }
 ]
 ```  
+***
+
   
 ### Edit User Profile  
 ```diff
